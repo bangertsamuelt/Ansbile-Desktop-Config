@@ -1,3 +1,5 @@
 ---
 - name: Install hyprland and related tools
   ansible.builtin.include_tasks: fedora_installation.yml
+
+...

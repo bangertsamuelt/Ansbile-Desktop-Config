@@ -7,3 +7,5 @@
     - name: Include role to install and configure the hyprland desktop environment
       ansible.builtin.include_role: 
         name: desktop
+
+...
