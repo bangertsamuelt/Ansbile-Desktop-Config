@@ -1,0 +1,32 @@
+---
+- name: Add hyprland COPR repo
+  community.general.copr:
+    name: solopasha/hyprland
+
+- name: Update system packages
+  ansible.builtin.dnf:
+    name: '*'
+    state: latest
+    update_cache: yes
+
+- name: Ensure hyprland is installed
+  ansible.builtin.dnf:
+    name: hyprland
+    state: present
+
+- name: Ensure hyprlock is installed
+  ansible.builtin.dnf:
+    name: hyprlock
+    state: present 
+
+- name: Ensure hypridle is installed
+  ansible.builtin.dnf:
+    name: hypridle
+    state: present 
+  
+- name: Ensure hyprpanel is installed
+  ansible.builtin.dnf:
+    name: hyprpanel
+    state: present
+
+...
