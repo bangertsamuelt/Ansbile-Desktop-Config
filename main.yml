@@ -1,6 +1,6 @@
 ---
 - name: Installs and configures hyprland on Fedora systems
-  hosts: all
+  hosts: desktop
   become: yes
 
   tasks:
